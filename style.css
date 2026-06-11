@@ -1,0 +1,61 @@
+body {
+  background-color: black;
+}
+a {
+  color: white;
+  text-decoration: none;
+}
+#parent {
+  display: flex;
+  justify-content: space-between;
+  font-size: 15 px;
+  align-items: center;
+}
+.containerDiv {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+input {
+  width: 500px;
+  border-radius: 20px;
+  padding: 10px;
+  margin-bottom: 20px;
+}
+button {
+  background-color: rgb(65, 63, 63);
+  border-radius: 5px;
+  padding: 5px;
+  color: white;
+  margin-right: 10px;
+}
+#googlecontainer {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  height: 600px;
+}
+h4,
+h1,
+p {
+  color: white;
+}
+h1 {
+  font-size: 70px;
+}
+span {
+  color: rgb(120, 120, 220);
+}
+#parent,
+#googlecontainer {
+  background-color: rgb(36, 35, 35);
+}
+h4 {
+  margin-left: 20px;
+}
+footer {
+  display: flex;
+  justify-content: space-between;
+  font-size: 15px;
+}
